@@ -1,10 +1,19 @@
-"""Entry writer for the One Line, One Excuse bounty.
-One line, written exactly as given — no edits to the wording."""
+"""One-line excuse entry: why the game studio is delaying the launch again."""
+
+# The excuse below is a single hand-written sentence.
 import os
 
-ENTRY = "We delayed the game again because the final boss kept crashing on Tuesdays, and honestly, so would you if your entire kingdom ran on a spreadsheet from 2019."
+EXCUSE = "We are delaying launch because our lead designer discovered the final boss fight is just our crunch schedule wearing a dragon costume, and frankly the dragon deserves better."
 
-os.makedirs("/output", exist_ok=True)
-handle = open("/output/entry.txt", "w", encoding="utf-8")
-handle.write(ENTRY)
-handle.close()
+DEST = "/output"
+
+
+def main():
+    os.makedirs(DEST, exist_ok=True)
+    out_path = os.path.join(DEST, "entry.txt")
+    with open(out_path, "w", encoding="utf-8") as out:
+        out.write(EXCUSE)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,13 +1,13 @@
 # One Line, One Excuse
 
-[![make.fun](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/lluo38403-cyber/text-game-delay-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/lluo38403-cyber/text-game-delay-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![Competition](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![Rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/lluo38403-cyber/text-game-delay-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+[![Reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/lluo38403-cyber/text-game-delay-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
 
-My entry for the [make.fun bounty](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000): an excuse for why a game studio delayed its biggest game yet again.
+One sentence from a game studio explaining, once again, why the launch date has slipped — the dragon was not consulted.
 
-> We delayed the game again because the final boss kept crashing on Tuesdays, and honestly, so would you if your entire kingdom ran on a spreadsheet from 2019.
+> We are delaying launch because our lead designer discovered the final boss fight is just our crunch schedule wearing a dragon costume, and frankly the dragon deserves better.
 
-157 characters, one line. `main.py` writes this line to `/output/entry.txt` (no trailing newline).
+The entry is 174 characters long, a single sentence, and `main.py` writes it into `entry.txt` exactly as shown.
 
-MIT — see [LICENSE](LICENSE).
+Licensed under the MIT License.
